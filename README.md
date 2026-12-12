@@ -19,9 +19,6 @@
   <a href="mailto:eduardoyukioaoki2015@hotmail.com">
     <img src="https://img.shields.io/badge/Email-2F81F7?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://eyacore.online" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Eyacore-0D1117?style=for-the-badge&logo=vercel&logoColor=58A6FF" alt="Eyacore"/>
-  </a>
   <img src="https://komarev.com/ghpvc/?username=YukioAoki&style=for-the-badge&color=0D1117" alt="Profile Views"/>
 </p>
 
