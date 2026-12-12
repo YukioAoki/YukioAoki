@@ -1,94 +1,84 @@
-<!-- PROFILE README (Dark / Cybersecurity Theme) -->
+<!-- PROFILE README (Dark / AI & Infrastructure Engineering) -->
 
 <p align="center">
-  <img src="./banner_github.png" width="100%" alt="Yukio - Infrastructure & Cybersecurity Labs banner"/>
+  <img src="./banner_github.png" width="100%" alt="Eduardo Yukio Aoki — Infrastructure & AI Engineering"/>
 </p>
 
-<h1 align="center">Olá! Eu sou o Eduardo Yukio 👋</h1>
+<h3 align="center">Hi There! Bem-vindo(a) ao meu perfil 👋</h3>
 
 <p align="center">
-  <b>Analista de Infraestrutura</b> com foco em <b>Segurança da Informação</b> e <b>Cloud (Azure)</b>
+  <b>Eduardo Yukio Aoki</b> • Analista de Infraestrutura & Engenharia de IA Aplicada
   <br/>
-  <sub>Blue Team • Wazuh • pfSense • VMware • PNETLab • MITRE ATT&CK • NIST CSF • CIS Controls</sub>
+  <sub>Ambientes Híbridos • Azure & Entra ID • Segurança Defensiva • Arquitetura & Orquestração de IA</sub>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Role-Infrastructure%20Analyst-0D1117?style=for-the-badge&logo=windows-terminal&logoColor=58A6FF" alt="Role: Infrastructure Analyst"/>
-  <img src="https://img.shields.io/badge/Focus-Cybersecurity%20%26%20Azure-0D1117?style=for-the-badge&logo=microsoftazure&logoColor=0078D4" alt="Focus: Cybersecurity & Azure"/>
   <a href="https://www.linkedin.com/in/eduardo-yukio-aoki/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: Eduardo Yukio Aoki"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:eduardoyukioaoki2015@hotmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-2F81F7?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-2F81F7?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=YukioAoki&style=for-the-badge&color=2F81F7" alt="Profile Views"/>
+  <a href="https://eyacore.online" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Eyacore-0D1117?style=for-the-badge&logo=vercel&logoColor=58A6FF" alt="Eyacore"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=YukioAoki&style=for-the-badge&color=0D1117" alt="Profile Views"/>
 </p>
 
 ---
 
-### 🚀 Sobre mim
+### 🧠 Sobre mim
 
-Analista de Infraestrutura na **Texel Tecnologia** (desde nov/2024), prestando suporte técnico a usuários e pontos remotos.  
-Tenho experiência em troubleshooting, melhoria contínua de serviços e projetos de **segurança e cloud**.
-
-| Área | Detalhes |
-| :--- | :--- |
-| 🎓 **Formação** | Segurança da Informação — Fatec Americana (2023) |
-| ☁️ **Foco Atual** | Cloud (Azure) & Segurança Cibernética (Blue Team) |
-| 🎯 **Objetivo** | Consolidar carreira como **Analista de Segurança da Informação** |
-| 📚 **Em Progresso** | `AZ-500` • `SC-100` |
-| 🔭 **No Radar** | `Security+` • `CISSP` |
-| 💻 **Linguagens** | **Python** e **C#** |
-| 🔧 **Experiência** | Gestão e migração de Tenants Microsoft 365, manutenção de serviços e segurança de dados |
+- 🏢 Atualmente **Analista de Infraestrutura** na **Texel Tecnologia** (suporte N2/N3, servidores, ambientes híbridos, M365, AD, Azure e Entra ID).
+- 🎓 Formado em **Segurança da Informação** pela **Fatec Americana** (2023) • **3x Microsoft Applied Skills**.
+- 🤖 Foco atual em **Arquitetura, Infraestrutura e Cibersegurança de IA**: hierarquia de modelos, engenharia de contexto, loops agênticos, **MCP**, subagentes e orquestração.
+- 🛡️ Experiência em redes e defesa operacional: **Sophos, Fortinet, MikroTik, Aruba, Ubiquiti UniFi**, SIEM, **Microsoft Defender** e **Intune**.
+- 🚀 Construindo plataformas próprias de inteligência, observabilidade e automação em produção.
 
 ---
 
-### 🛠️ Linguagens e Ferramentas
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=azure,windows,powershell,linux,bash,python,cs,dotnet,docker,postgres,git,github,vscode&theme=dark" alt="Tech Stack"/>
-</p>
-
----
-
-### 📌 Projetos & Laboratórios em Destaque
-
-*(em breve adicionarei repositórios com laboratórios e automações)*
-
-- 🔹 **SOC Case Study** com **Wazuh** (detecção, monitoramento e resposta a incidentes)
-- 🔹 **Gestão de Inventário & Chamados** com **GLPI**
-- 🔹 **Laboratórios de Rede & Firewall** com **pfSense / OPNsense**
-- 🔹 **Migrações e Governança** para **Microsoft 365**
-
----
-
-### 📅 Roadmap de Certificações
-
-- [x] Concluir Fatec (Segurança da Informação)
-- [ ] Microsoft Certified: Azure Security Engineer Associate (**AZ-500**)
-- [ ] Microsoft Certified: Cybersecurity Architect Expert (**SC-100**)
-- [ ] CompTIA **Security+**
-- [ ] ISC2 **CISSP**
-
----
-
-### 📊 Estatísticas do GitHub
+### 📊 GitHub Stats
 
 <p align="center">
   <img height="165" alt="GitHub Stats — YukioAoki" src="https://github-readme-stats.vercel.app/api?username=YukioAoki&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF" />
   <img height="165" alt="Top Languages — YukioAoki" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YukioAoki&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF" />
 </p>
 
-<p align="center">
-  <img height="165" alt="GitHub Streak — YukioAoki" src="https://github-readme-streak-stats.herokuapp.com/?user=YukioAoki&theme=github-dark-blue&hide_border=true&background=0D1117" />
+---
+
+### 🛠️ My Skills & Stack
+
+**AI, Data & Automation**
+<p>
+  <img src="https://img.shields.io/badge/Python_3.12-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/PostgreSQL_&_pgvector-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
+  <img src="https://img.shields.io/badge/MCP_&_Agents-0D1117?style=for-the-badge&logo=openai&logoColor=58A6FF" alt="MCP & Agents"/>
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/>
 </p>
 
-<p align="center">
-  <img alt="GitHub Trophies — YukioAoki" src="https://github-profile-trophy.vercel.app/?username=YukioAoki&theme=darkhub&no-frame=true&no-bg=true&row=1&column=6" />
+**Cloud, Infra & Security**
+<p>
+  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
+  <img src="https://img.shields.io/badge/Microsoft_365_&_Entra_ID-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="M365 & Entra ID"/>
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Linux_ARM64-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </p>
 
 ---
 
+### 🚀 Projetos & Sistemas em Evolução
+
+- **Eyacore Intelligence Stack** (`eyacore.online`): plataforma auto-hospedada em VPS OCI Ampere A1 ARM64 (Ubuntu 24.04) com Python 3.12, PostgreSQL 16 (`pgvector`), modelos via `hermes-gateway`, n8n, Docker, Nginx Proxy Manager, **10 painéis no Grafana** e bots no Telegram (`@eyacore_secops_bot`).
+- **Pipelines de Threat Intel & Dados**: fluxos automatizados em n8n + PostgreSQL alimentando painéis analíticos de inteligência de ameaças (**CVEs / NVD / CISA KEV**) e dados abertos.
+- **Automação & Aplicações Web**: scripts de provisionamento e limpeza Windows em PowerShell (`Uninstall-DellApps-v2.ps1`, `Uninstall-AllOffice`) e apps web (`appescalas` / `appescalas2`) em Vercel + Neon.
+- **Cérebro (`YukioAoki/cerebro`)**: núcleo privado de inteligência e memória técnica em evolução contínua.
+
+---
+
 <p align="center">
-  <sub>Made with ❤️ by Eduardo Yukio • Theme: Dark</sub>
+  <sub>Infraestrutura Corporativa • Segurança Defensiva • Engenharia de IA</sub>
 </p>
