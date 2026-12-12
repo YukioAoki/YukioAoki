@@ -74,8 +74,8 @@
 
 - **Eyacore Intelligence Stack** (`eyacore.online`): plataforma auto-hospedada em VPS OCI Ampere A1 ARM64 (Ubuntu 24.04) com Python 3.12, PostgreSQL 16 (`pgvector`), modelos via `hermes-gateway`, n8n, Docker, Nginx Proxy Manager, **10 painéis no Grafana** e bots no Telegram (`@eyacore_secops_bot`).
 - **Pipelines de Threat Intel & Dados**: fluxos automatizados em n8n + PostgreSQL alimentando painéis analíticos de inteligência de ameaças (**CVEs / NVD / CISA KEV**) e dados abertos.
-- **Automação & Aplicações Web**: scripts de provisionamento e limpeza Windows em PowerShell (`Uninstall-DellApps-v2.ps1`, `Uninstall-AllOffice`) e apps web (`appescalas` / `appescalas2`) em Vercel + Neon.
-- **Cérebro (`YukioAoki/cerebro`)**: núcleo privado de inteligência e memória técnica em evolução contínua.
+- **Automação Operacional**: scripts de provisionamento e limpeza Windows em PowerShell (`Uninstall-DellApps-v2.ps1`, `Uninstall-AllOffice`).
+- **Cérebro**: núcleo privado de inteligência e memória técnica em evolução contínua.
 
 ---
 
