@@ -29,7 +29,7 @@
 
 ### 🧠 Sobre mim
 
-- 🏢 Atualmente **Analista de Infraestrutura** na **Texel Tecnologia** (suporte N2/N3, servidores, ambientes híbridos, M365, AD, Azure e Entra ID).
+- 🏢 Atualmente **Analista de Infraestrutura** na **Texel Tecnologia** (suporte N2 externo, servidores, ambientes híbridos, M365, AD, Azure e Entra ID).
 - 🎓 Formado em **Segurança da Informação** pela **Fatec Americana** (2023) • **3x Microsoft Applied Skills**.
 - 🤖 Foco atual em **Arquitetura, Infraestrutura e Cibersegurança de IA**: hierarquia de modelos, engenharia de contexto, loops agênticos, **MCP**, subagentes e orquestração.
 - 🛡️ Experiência em redes e defesa operacional: **Sophos, Fortinet, MikroTik, Aruba, Ubiquiti UniFi**, SIEM, **Microsoft Defender** e **Intune**.
